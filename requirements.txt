@@ -1,0 +1,3 @@
+# Linguagem Semente Construtora
+# Não há dependências externas - apenas biblioteca padrão Python
+# Python 3.7 ou superior
